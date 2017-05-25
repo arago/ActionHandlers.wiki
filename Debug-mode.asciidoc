@@ -1,5 +1,3 @@
-= Debug mode
-
 In debug mode, the ActionHandler does not detach itself from the terminal, so in case of an uncaught exception, logging and backtrace information will be printed to stderr.
 
 == Starting an ActionHandler in Debug mode:
